@@ -1,4 +1,6 @@
-Team Phantom uses Altium Designer for our hardware work. Altium is where we design schematics and layout PCBs. For new members and others looking to get started with Altium, checkout our tutorial videos below:
+Team Phantom uses Altium Designer for our hardware work. Altium is where we design schematics and layout PCBs. For new members and others looking to get started with Altium, checkout our tutorial videos.
+
+To create your altium live account, send an e-mail to gabriels@sfu.ca, this will allow you to download the Altium software and get started with the Team Phantom license. The software can be downloaded [here](https://www.altium.com/products/downloads).
 
 ## 555 Timer Circuit
 
