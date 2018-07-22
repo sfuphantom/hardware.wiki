@@ -4,6 +4,8 @@ Team Phantom uses Altium Designer for our hardware work. Altium is where we desi
 
 Our tutorial will go through how to design a circuit and PCB that uses the 555 timer Integrated Circuit (IC) to flash an LED. You can think of it as the 'Hello World' of electronics, similar to blinky for microcontrollers. 
 
+![](https://www.allaboutcircuits.com/uploads/thumbnails/astable-555-timer-led-flasher-circuit.png?v=1452324995871)
+
 The prototype can be seen [here](http://www.555-timer-circuits.com/flashing-led.html).
 
 ### Tutorials
