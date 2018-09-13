@@ -11,3 +11,5 @@ The BSPD is one of the key systems that has control over shutting down the entir
 * Schematic for sensor data acquisition
 * Schematic for timing logic in hardware
 * Schematic for rest of BSPD
+* PCB for BSPD (2 layers, within 100mmx100mm)
+* Documentation on functionality and features
