@@ -10,5 +10,6 @@ The TSAL is an indicator of safety around the vehicle, showing the user if HV is
 * BOM for all components in TSAL
 * Schematic of TSAL
 * PCB for TSAL (2 layers, within 100mmx100mm)
+* Mounting to roll hoop integration with mechanical team (thx gurmesh)
 * Documentation on functionality and features
 * This is a High Voltage PCB, a document must be created with screenshots demonstrating all the HV isolation rules followed
