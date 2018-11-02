@@ -1,6 +1,6 @@
 # Shutdown Circuit Project Description
 ### Responsible Engineers
-______ & ______
+Steven Richter
 ### High Level Project Objective
 To design the vehicle's main safety circuit, capable of opening the AIRs subject to a system fault. 
 ### Purpose of the Project
