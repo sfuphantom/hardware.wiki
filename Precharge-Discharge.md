@@ -1,6 +1,6 @@
 # Precharge/Discharge Project Description
 ### Responsible Engineers
-Gurmesh Sidhu & _____
+Andrei Divinagracia, Ryan Heo & Isabelle Trujillo
 ### High Level Project Objective
 To design the inverter precharge and discharge circuit, interfacing with shutdown circuit as needed.
 ### Purpose of the Project
